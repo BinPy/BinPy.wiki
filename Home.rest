@@ -17,7 +17,7 @@ Links
 [[Download current version|http://binpy.org/download.html]] |
 [[Documentation|http://packages.python.org/BinPy/index.html]] |
 [[Issues tracker|https://github.com/BinPy/BinPy/issues?state=open]] |
-[[Release Notes|https://github.com/BinPy/BinPy/wiki/Release-Notes|]]
+[[Release Notes|https://github.com/BinPy/BinPy/releases]]
 
 What is [[BinPy|http://www.binpy.org]]?
 ==============
