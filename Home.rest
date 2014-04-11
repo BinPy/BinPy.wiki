@@ -89,7 +89,7 @@ GSoC 2014
 Development
 ==========
 
-* [[Getting The Latest development version]] -- How to get the latest development version of BinPy.
+* [[Getting The Latest development version|Download Installation]] -- How to get the latest development version of BinPy.
 * [[Development workflow]] -- How to send a Pull Request.
 * [[Writing documentation]] -- How to write docstrings, tutorials etc.
 * [[Running tests]] -- How to test the code and examples in documentation.
