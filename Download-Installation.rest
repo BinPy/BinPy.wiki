@@ -11,7 +11,8 @@ The latest .exe file for Windows  - [[https://pypi.python.org/packages/any/B/Bin
 
 
 All Downloads
--------------
+---------------
+
 
 **Linux**
 
@@ -22,18 +23,21 @@ All Downloads
 [[https://pypi.python.org/packages/any/B/BinPy/]]
 
 Repository Download via GITHUB
-------------------------------
+-------------------------------
+
 
 To clone the BinPy repository from the github issue the following command :
 
-..code-block:: shell
-  sudo git clone https://github.com/BinPy/BinPy.git
+.. code::bash
+  
+   sudo git clone https://github.com/BinPy/BinPy.git
 
-Downloading the source Via PyPy
+
+
+Downloading the source Via PyPi
 --------------------------------
 
-You can also download it from the Python Package Index, either downloading the
-source ([[http://pypi.python.org/pypi/sympy]])
+You can also download it from the Python Package Index([[http://pypi.python.org/pypi/sympy]]).
 
 =============
 Installation:
@@ -44,25 +48,33 @@ Through the tarball
 
 Extract the archive, on unix systems (Linux, BSD, Mac OS X, Cygwin, etc.) this can be done with the command:
 
-..code:: shell
-  tar xzf binpy-*.tar.gz
+.. code:: bash
 
-Follow the installation instructions below or the README located in the newly created BinPy directory.
+   tar xzf binpy-*.tar.gz
+
+migrate into the BinPy root directory [ where setup.py exists ] and issue the following command.
+
+.. code:: python
+
+   sudo python setup.py install
 
 Via pip
 -------
 
-..code:: shell
-  sudo pip install --upgrade BinPy`
+.. code:: bash
+
+   sudo pip install --upgrade BinPy
 
 Via the Downloaded source code.
 -------------------------------
 
- - Migrate into the BinPy root directory [ Where the setup.py file exists ].
+  Migrate into the BinPy root directory [ Where the setup.py file exists ].
 
- - Issue the following command
-..code:: shell
-  sudo python setup.py install
+  Issue the following command
+
+.. code:: bash
+
+   sudo python setup.py install
 
 This will perform a global installation.
 
