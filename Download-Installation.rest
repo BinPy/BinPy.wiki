@@ -65,12 +65,11 @@ Via pip
 
    sudo pip install --upgrade BinPy
 
-Via the Downloaded source code.
--------------------------------
+Via the Downloaded source code
+------------------------------
 
-  Migrate into the BinPy root directory [ Where the setup.py file exists ].
 
-  Issue the following command
+Migrate into the BinPy root directory [ Where the setup.py file exists ] and issue the following command:
 
 .. code:: bash
 
