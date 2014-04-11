@@ -1,0 +1,77 @@
+========
+Download
+========
+
+Latest release - 0.3
+--------------------
+
+The latest .tar.gz file for Linux - [[https://pypi.python.org/packages/source/B/BinPy/BinPy-0.3.tar.gz]]
+
+The latest .exe file for Windows  - [[https://pypi.python.org/packages/any/B/BinPy/BinPy-0.3.win-amd64.exe]]
+
+
+All Downloads
+-------------
+
+**Linux**
+
+[[https://pypi.python.org/packages/source/B/BinPy/]]
+
+**Windows**
+
+[[https://pypi.python.org/packages/any/B/BinPy/]]
+
+Repository Download via GITHUB
+------------------------------
+
+To clone the BinPy repository from the github issue the following command :
+
+..code-block:: shell
+  sudo git clone https://github.com/BinPy/BinPy.git
+
+Downloading the source Via PyPy
+--------------------------------
+
+You can also download it from the Python Package Index, either downloading the
+source ([[http://pypi.python.org/pypi/sympy]])
+
+=============
+Installation:
+=============
+
+Through the tarball
+-------------------
+
+Extract the archive, on unix systems (Linux, BSD, Mac OS X, Cygwin, etc.) this can be done with the command:
+
+..code:: shell
+  tar xzf binpy-*.tar.gz
+
+Follow the installation instructions below or the README located in the newly created BinPy directory.
+
+Via pip
+-------
+
+..code:: shell
+  sudo pip install --upgrade BinPy`
+
+Via the Downloaded source code.
+-------------------------------
+
+ - Migrate into the BinPy root directory [ Where the setup.py file exists ].
+
+ - Issue the following command
+..code:: shell
+  sudo python setup.py install
+
+This will perform a global installation.
+
+For Windows
+------------
+
+Double click on the .exe file to install it.
+
+Testing Your installation
+-------------------------
+
+To test that BinPy works migrate into BinPy/examples directory and execute any one of the examples to see if everything works smoothly.
