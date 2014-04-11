@@ -1,0 +1,100 @@
+====
+Wiki
+====
+
+Welcome to the [[BinPy|http://www.binpy.org]] wiki!
+
+Every one is encouraged to participate in this wiki. Sign in to start contributing. Use [[Sandbox]] for testing pages.
+
+For a list of all available wiki pages click `here <https://github.com/BinPy/BinPy/wiki/_pages>`__.
+
+Links
+=====
+
+[[Project Main Page|http://www.binpy.org/]] |
+[[Links to Blog posts related to BinPy|https://github.com/BinPy/BinPy/wiki/Blog-Posts]] |
+[[Mailing list|http://groups.google.com/group/binpy]] |
+[[Download current version|http://binpy.org/download.html]] |
+[[Documentation|http://packages.python.org/BinPy/index.html]] |
+[[Issues tracker|https://github.com/BinPy/BinPy/issues?state=open]] |
+[[Release Notes|https://github.com/BinPy/BinPy/wiki/Release-Notes|]]
+
+What is [[BinPy|http://www.binpy.org]]?
+==============
+
+[[BinPy|http://www.binpy.org]] is an electronics virtualization package written purely in [[Python|http://python.org]]. [[BinPy|http://www.binpy.org]] is easy to use and
+install (see the [[download instructions|Download Installation]] and
+[[tutorial]] for more information), and works with Python >= 2.5 on all platforms including Linux, Windows, and Mac OS X.
+
+BinPy's currently available resources include:
+
+*  Gates
+
+   All basic logic gates (AND, OR, EXOR, NAND, NOR, XNOR, NOT)
+
+*  Combinational logics
+
+   Adders, Subtractors, Multipliers, Multiplexers, Demultiplexers, Encoders and Decoders.
+
+*  Sequential logics
+
+   Flip Flops, A variety of multi bit Counters and Registers.
+
+*  Integrated Circuits
+
+   A huge collection of Integrated circuits covering almost the entire 7000 series and a number of 4000 series IC modules.
+
+*  Tools
+
+   Clock, Power Source, 7 segment display, Multivibrator and a command line Oscilloscope.
+
+*  Analog tools [ Under development ]
+
+   Analog sources and resistor.
+
+*  Algorithms
+
+   Quine-McCluskey Algorithm (To find minimized Boolean Equation)
+   Moore Machine Optimizer.
+   Expression Parser.
+   
+
+Documentation
+============
+
+The main BinPy documentation is maintained at [[http://packages.python.org/BinPy/index.html]].
+
+The issue tracker is located at [[https://github.com/BinPy/BinPy/issues?state=open]].
+
+An extensive collection of examples have been made available by our developers and is available in the [[examples|https://github.com/BinPy/BinPy/tree/develop/BinPy/examples]] folder. This is a great place to understand the functionality and usage of all the available modules in BinPy.
+
+Projects / Ideas
+================
+
+* [[Roadmap]] -- Our roadmap to BinPy 1.0
+* [[Ideas]] -- A discussion page where anyone can contribute ideas that could be useful for BinPy.
+* [[Technical References]] -- Related electronic literature and websites.
+* [[Test automation]] -- Wishlist scratchpad for streamlining the test suite.
+
+Google Summer of Code
+=====================
+
+GSoC 2014
+---------
+* [[GSoC 2014 Ideas|http://binpy.github.io/ideas.html]] -- An Idea list for the Google Summer of Code 2014.
+* [[GSoC 2014 Organization Application]] -- Our application to be an organization for Google Summer of Code 2014
+* [[GSoC 2014 Application Template|http://binpy.github.io/ideas.html]] -- The template for student applications for Google Summer of Code.
+* [[GSoC 2014 Report]] -- Report for the GSoC 2014
+
+Development
+==========
+
+* [[Getting The Latest development version]] -- How to get the latest development version of BinPy.
+* [[Development workflow]] -- How to send a Pull Request.
+* [[Writing documentation]] -- How to write docstrings, tutorials etc.
+* [[Running tests]] -- How to test the code and examples in documentation.
+
+License
+=======
+
+Refer this [[license file|https://github.com/BinPy/BinPy/blob/develop/LICENSE]] for more info.
