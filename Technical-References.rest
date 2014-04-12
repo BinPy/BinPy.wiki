@@ -16,12 +16,12 @@ Links to good books
 
 **General Electronics**
 
-[[Practical Electronics for Inventors|http://amzn.com/0071771336]]
-[[Getting Started in Electronics|http://amzn.com/0945053282]]
-[[Encyclopedia of Electronic Components Volume 1|http://amzn.com/1449333893]]
-[[Encyclopedia of Electronic Components Volume 2|http://amzn.com/1449334180]]
+1. [[Practical Electronics for Inventors|http://amzn.com/0071771336]]
+2. [[Getting Started in Electronics|http://amzn.com/0945053282]]
+3. [[Encyclopedia of Electronic Components Volume 1|http://amzn.com/1449333893]]
+4. [[Encyclopedia of Electronic Components Volume 2|http://amzn.com/1449334180]]
 
 
 **Digital Electronics**
 
-[[Digital Fundamentals By Floyd|http://amzn.com/0132359235]]
+1. [[Digital Fundamentals By Floyd|http://amzn.com/0132359235]]
