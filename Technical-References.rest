@@ -1,0 +1,27 @@
+Links to Technical Literature and Learning Material.
+----------------------------------------------------
+
+**Basic:**
+
+1. [[Basic Digital Electronics - From National Instruments|http://www.ni.com/white-paper/14493/en/]]
+2. [[Interactive tutorial on Digital Electronics.|http://www.wisc-online.com/Objects/ViewObject.aspx?ID=dig1302]]
+
+**Intermediate:**
+
+1. [[Basic electronics|https://www.clear.rice.edu/elec201/Book/basic_elec.html]]
+2. [[http://www.electronics-tutorials.ws/]]
+
+Links to good books
+-------------------
+
+**General Electronics**
+
+[[Practical Electronics for Inventors|http://amzn.com/0071771336]]
+[[Getting Started in Electronics|http://amzn.com/0945053282]]
+[[Encyclopedia of Electronic Components Volume 1|http://amzn.com/1449333893]]
+[[Encyclopedia of Electronic Components Volume 2|http://amzn.com/1449334180]]
+
+
+**Digital Electronics**
+
+[[Digital Fundamentals By Floyd|http://amzn.com/0132359235]]
