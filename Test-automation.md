@@ -1,0 +1,1 @@
+**Please add your ideas on automating some of the tests as BinPy grows in size**
