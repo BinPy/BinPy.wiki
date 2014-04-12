@@ -1,4 +1,5 @@
-### The Roadmap for BinPy ###
+The Roadmap for BinPy 
+----------------------
 
 **Draft of our Road map for different versions.**
 
