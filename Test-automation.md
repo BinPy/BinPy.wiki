@@ -1,1 +1,1 @@
-**Please add your ideas on automating some of the tests as BinPy grows in size**
+**Please add your ideas on automating the tests for new features as BinPy grows in size**
