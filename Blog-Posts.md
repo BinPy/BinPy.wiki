@@ -3,7 +3,7 @@ Please add all your blog entries here:
 ####Official Blog Posts:
 #####All official Blog posts or guides / tutorials:
 
-1. http://lifelesscode.blogspot.in/2014/03/binpy-n-bit-ripple-counter.html
+1. http://blog.binpy.org/post/79805072534/how-pin-class-works
 
 
 ####Unofficial Blog Posts:
@@ -12,3 +12,5 @@ Please add all your blog entries here:
 1. http://nediim.blogspot.in/2014/03/half-adder-implementation-using-binpy.html
 
 2. http://techheck.blogspot.in/2014/03/binpy-only-python-libray-that-will-help.html
+
+3. http://lifelesscode.blogspot.in/2014/03/binpy-n-bit-ripple-counter.html
