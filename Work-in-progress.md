@@ -18,3 +18,4 @@ Raghav R V ( rvraghav93 ):
 #####Notes:
 ######
 
+####3. [ Idea ] - All the IC's could be based on pin class. They all could have a set of pins. Which will have by default connector  support embedded in it.
