@@ -10,4 +10,10 @@ Raghav R V ( rvraghav93 ):
 ######Stuck at connector implementation in ics. --> working on it.
 ######
 
+####2. Stepper Motor
+#####PR: #200
+#####PROGRESS: 30%
+
+#####Notes:
+######
 
