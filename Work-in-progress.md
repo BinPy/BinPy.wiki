@@ -9,7 +9,8 @@ Raghav R V ( rvraghav93 ):
 ######Issues with adder() and subtractor() --> Issue has been reported : #205 -- Fixed in #212
 ######Stuck at connector implementation in ics. --> Done
 ######Working on series 4000 --> Done
-######Working on series 7000 --> 
+######Working on series 7000 --> Done
+######Working on remaining examples --> 
 
 ####2. Stepper Motor
 #####PR: #200
