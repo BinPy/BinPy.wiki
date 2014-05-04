@@ -3,7 +3,7 @@ Please add all your blog entries here:
 ####Official Blog Posts:
 #####All official Blog posts or guides / tutorials:
 
-1. http://blog.binpy.org/post/79805072534/how-pin-class-works
+1. http://blog.binpy.org/2014/05/how-pin-class-works.html
 
 
 ####Unofficial Blog Posts:
