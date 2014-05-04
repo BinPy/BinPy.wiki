@@ -34,5 +34,5 @@
 
 <a id="ics"></a>
 ######ICs
-*7400 Series Completion
-*4000 Series Completion
+* 7400 Series Completion
+* 4000 Series Completion
