@@ -4,7 +4,7 @@
 
 | Name | In Progress ? | Statistics | ![Done](http://www.bankatunion.com/home/fiFiles/static/images/green_check_mark.png) | Links |
 |---|---|---|---|---|
-| [Analog Components](#Analog-Components) | Yes | / | |
+| [Analog Components](#analog-components) | Yes | / | |
 | [ICs](#ics) | No | / | |
 
 ######Connector
