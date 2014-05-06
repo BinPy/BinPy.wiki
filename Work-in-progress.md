@@ -6,11 +6,14 @@
 |---|---|---|---|---|
 | [Analog Components](#analog-components) | Yes | / | |
 | [ICs](#ics) | No | / | |
+| Algorithms(#algorithms
 
 ######Connector
 * Revamp
 * Expression evaluation at init stage
 * Trigger method replacement
+
+
 
 <a id="Pin class"></a>
 * Universal Pin Class for all connections
