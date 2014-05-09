@@ -14,3 +14,5 @@ Please add all your blog entries here:
 2. http://techheck.blogspot.in/2014/03/binpy-only-python-libray-that-will-help.html
 
 3. http://lifelesscode.blogspot.in/2014/03/binpy-n-bit-ripple-counter.html
+
+4. http://petermlm.wordpress.com/2014/04/11/prototype-for-the-binpy-gui-project/
