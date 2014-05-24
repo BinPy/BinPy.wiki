@@ -2,17 +2,17 @@
 
 #####To Do List for GSoC 14
 
-| Name | In Progress ? | Statistics | ![Done](http://www.bankatunion.com/home/fiFiles/static/images/green_check_mark.png) | Links |
-|---|---|---|---|---|
-| [Analog Components](#analog-components) | No | / | |
-| [All Digital ICs](#ics) | No | / | |
-| [Algorithms](#algorithms) | Yes | 1 / 7 | |
-| [GUI - Workbench](#workbench) | No | |
-| [GUI - Oscilloscope](#oscilloscope) | No | |
-| [8085](#microprocessors) | No | |
-| [8086](#microprocessors) | No | |
-| [8051](#microprocessors) | No | |
-| [GSM Modem](#gsmmodem) | No | |
+| Name | Statistics | ![Done](http://www.bankatunion.com/home/fiFiles/static/images/green_check_mark.png) | Links |
+|---|---|---|---|
+| [Analog Components](#analog-components) | | |
+| [All Digital ICs](#ics) | | |
+| [Algorithms](#algorithms) | 1 / 7 | |
+| [GUI - Workbench](#workbench) | | |
+| [GUI - Oscilloscope](#oscilloscope) | | |
+| [8085](#microprocessors) | | |
+| [8086](#microprocessors) | | |
+| [8051](#microprocessors) | | |
+| [GSM Modem](#gsmmodem) | | |
 | [Verilog](#verilog) | | |
 | [Example Project](#examples) | | |
 
@@ -57,5 +57,6 @@
 * Verilog export
 
 ###### examples
+* IPy Notebook examples for every module.
 * Sample Project 1
 * Sample Project 2
