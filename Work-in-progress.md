@@ -6,23 +6,15 @@
 |---|---|---|---|---|
 | [Analog Components](#analog-components) | No | / | |
 | [All Digital ICs](#ics) | No | / | |
-| Algorithms(#algorithms) | Yes | 1 / 7 | |
-| GUI - Workbench (#workbench) | No | |
-| GUI - Oscilloscope (#oscilloscope) | No | |
-| 8085 (#microprocessors) | No | |
-| 8086 (#microprocessors) | No | |
-| 8051 (#microprocessors) | No | |
-| GSM Modem (#gsmmodem) | No | |
-| Verilog (#verilog) | | |
-| Example Project (#examples) | | |
-
-<a id="Pin class"></a>
-* Universal Pin Class for all connections
-######Pin Class
-
-######Counter
-
-######Adders
+| [Algorithms](#algorithms) | Yes | 1 / 7 | |
+| [GUI - Workbench](#workbench) | No | |
+| [GUI - Oscilloscope](#oscilloscope) | No | |
+| [8085](#microprocessors) | No | |
+| [8086](#microprocessors) | No | |
+| [8051](#microprocessors) | No | |
+| [GSM Modem](#gsmmodem) | No | |
+| [Verilog](#verilog) | | |
+| [Example Project](#examples) | | |
 
 ######Algorithms
 * Expression evaluation using Tree parsing
@@ -42,3 +34,28 @@
 ######ICs
 * 7400 Series Completion
 * 4000 Series Completion
+
+###### WorkBench
+* IC tester bench.
+* Include docstring support
+
+###### Oscilloscope
+* Real time oscilloscope
+* Connector support
+* 2 channel
+
+###### Microprocessors
+* 8085
+* 8086
+* 8051
+
+###### GSM
+* Gsm module capable of communicating with a real GSM Module. 
+
+###### Verilog
+* Verilog import 
+* Verilog export
+
+###### examples
+* Sample Project 1
+* Sample Project 2
