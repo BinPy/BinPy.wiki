@@ -8,7 +8,7 @@
 | [All Digital ICs](#ics) | | |
 | [Algorithms](#algorithms) | 2.5 / 7 | |
 | [GUI - Workbench](#workbench) | | |
-| [GUI - Oscilloscope](#oscilloscope) | | |
+| [Oscilloscope(s)](#oscilloscope) | | |
 | [8085](#microprocessors) | * | |
 | [8086](#microprocessors) | | |
 | [8051](#microprocessors) | | |
