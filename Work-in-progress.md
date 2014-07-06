@@ -45,9 +45,9 @@
 * Include docstring support
 
 ###### Oscilloscope
-* Real time oscilloscope
-* Connector support
-* 2 channel
+* Simple oscilloscope based on matplotlib
+* GUI oscilloscope
+* ~~ASCII oscilloscope~~
 
 ###### Microprocessors
 * Modules [ WIP ]
