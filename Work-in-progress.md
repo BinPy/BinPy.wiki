@@ -4,11 +4,11 @@
 
 | Name | Statistics | ![Done](http://www.bankatunion.com/home/fiFiles/static/images/green_check_mark.png) | Links |
 |---|---|---|---|
-| [Analog Components](#analog-components) | 3 / 5 | |
+| [Analog Components](#analog-components) | 4 / 5 | |
 | [All Digital ICs](#ics) | | |
-| [Algorithms](#algorithms) | 2.5 / 7 | |
+| [Algorithms](#algorithms) | 4 / 10 | |
 | [GUI - Workbench](#workbench) | | |
-| [Oscilloscope(s)](#oscilloscope) | | |
+| [Oscilloscope(s)](#oscilloscope) | 2 / 3 | |
 | [8085](#microprocessors) | * | |
 | [8086](#microprocessors) | | |
 | [8051](#microprocessors) | | |
@@ -20,8 +20,9 @@
 * Expression evaluation using Tree parsing [ WIP ]
 * Definitive expression class [ Partially implemented before the start of GSoC, Will need some dusting ]
 * Unifying the FSM's currently implemented to provide a reusable custom configurable FPGA-like block to set inputs and  get outputs.
-* K-Map
+* ~~K-Map~~
 * ~~Tree Structure of Connectors~~
+* ~~Auto Updater / Linker Modules~~
 * Espresso algorithm for logic minimization
 * ~~Multiplication algos~~ [ Not pushed yet ]
 * Division algos
@@ -31,8 +32,8 @@
 * ~~Analog to digital conversion ( 4, 8, 16, IEEE32, IEEE64 )~~
 * ~~Digital to analog conversion ( 4, 8, 16, IEEE32, IEEE64 )~~
 * ~~Analog Buffer Bank ( With attenuation Support )~~
-* Signal Generator - Sine, Square, Ramp, TTL, Triangular
-* 555 Timer, Resistor, Capacitor, Diode
+* ~~Signal Generator - Sine, Square, Ramp, TTL, Triangular~~
+* Resistor, Capacitor, Inductor, Diode
 
 ######ICs
 * 7400 Series Completion
@@ -44,9 +45,9 @@
 * IC tester bench.
 * Include docstring support
 
-###### Oscilloscope
-* Simple oscilloscope based on matplotlib
-* GUI oscilloscope
+###### Oscilloscope(s)
+* ~~Simple oscilloscope based on matplotlib~~
+* GUI oscilloscope [ BinPyDesk ]
 * ~~ASCII oscilloscope~~
 
 ###### Microprocessors
