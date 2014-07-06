@@ -20,6 +20,7 @@
 * Expression evaluation using Tree parsing [ WIP ]
 * Definitive expression class [ Partially implemented before the start of GSoC, Will need some dusting ]
 * Unifying the FSM's currently implemented to provide a reusable custom configurable FPGA-like block to set inputs and  get outputs.
+* K-Map
 * ~~Tree Structure of Connectors~~
 * Espresso algorithm for logic minimization
 * ~~Multiplication algos~~ [ Not pushed yet ]
