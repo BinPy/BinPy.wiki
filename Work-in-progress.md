@@ -4,7 +4,7 @@
 
 | Name | Statistics | ![Done](http://www.bankatunion.com/home/fiFiles/static/images/green_check_mark.png) | Links |
 |---|---|---|---|
-| [Analog Components](#analog-components) | 4 / 5 | |
+| [Analog Components](#analog-components) | 4 / 6 | |
 | [All Digital ICs](#ics) | | |
 | [Algorithms](#algorithms) | 4 / 10 | |
 | [GUI - Workbench](#workbench) | | |
@@ -34,6 +34,7 @@
 * ~~Analog Buffer Bank ( With attenuation Support )~~
 * ~~Signal Generator - Sine, Square, Ramp, TTL, Triangular~~
 * Resistor, Capacitor, Inductor, Diode
+* 555 Timer IC
 
 ######ICs
 * 7400 Series Completion
