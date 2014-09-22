@@ -1,7 +1,3 @@
-####Raghav R V ( rvraghav93 ):
-
-#####To Do List for GSoC 14
-
 | Name | Statistics | ![Done](http://www.bankatunion.com/home/fiFiles/static/images/green_check_mark.png) | Links |
 |---|---|---|---|
 | [Analog Components](#analog-components) | 4 / 6 | |
