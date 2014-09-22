@@ -22,7 +22,7 @@ Links
 What is [[BinPy|http://www.binpy.org]]?
 ==============
 
-[[BinPy|http://www.binpy.org]] is an electronics virtualization package written purely in [[Python|http://python.org]]. [[BinPy|http://www.binpy.org]] is easy to use and
+[[BinPy|http://www.binpy.org]] is an digital electronics simulation / learning package written purely in [[Python|http://python.org]]. [[BinPy|http://www.binpy.org]] is easy to use and
 install (see the [[download instructions|Download Installation]] and
 [[tutorial]] for more information), and works with Python >= 2.5 on all platforms including Linux, Windows, and Mac OS X.
 
@@ -35,6 +35,14 @@ BinPy's currently available resources include:
 *  Combinational logics
 
    Adders, Subtractors, Multipliers, Multiplexers, Demultiplexers, Encoders and Decoders.
+
+* Multiplication Algorithms
+   
+   Karatsuba's Mutliplication algorithm, Booth's algorithm, Robertson's algorithm, Toom-3 Multiplication algorithm, SSA
+
+* Division Algorithms
+
+   Restoring and Non Restoring basic binary division algorithms.
 
 *  Sequential logics
 
@@ -56,8 +64,11 @@ BinPy's currently available resources include:
 
    Quine-McCluskey Algorithm (To find minimized Boolean Equation)
    Moore Machine Optimizer.
-   Expression Parser.
    
+*  Expression Parser.
+
+   Tree based expression structure to parse and manipulate expressions.
+   K-Map generation utility
 
 Documentation
 ============
@@ -82,9 +93,7 @@ Google Summer of Code
 GSoC 2014
 ---------
 * [[GSoC 2014 Ideas|http://binpy.github.io/ideas.html]] -- An Idea list for the Google Summer of Code 2014.
-* [[GSoC 2014 Organization Application]] -- Our application to be an organization for Google Summer of Code 2014
 * [[GSoC 2014 Application Template|http://binpy.github.io/ideas.html]] -- The template for student applications for Google Summer of Code.
-* [[GSoC 2014 Report]] -- Report for the GSoC 2014
 
 Development
 ==========
