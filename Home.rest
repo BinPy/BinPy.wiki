@@ -93,7 +93,7 @@ Google Summer of Code
 GSoC 2014
 ---------
 * [[GSoC 2014 Ideas|http://binpy.github.io/ideas.html]] -- An Idea list for the Google Summer of Code 2014.
-* [[GSoC 2014 Application Template|http://binpy.github.io/ideas.html]] -- The template for student applications for Google Summer of Code.
+* [[GSoC 2014 Application Template|http://www.binpy.org/ideas.html#proposal]] -- The template for student applications for Google Summer of Code.
 
 Development
 ==========
