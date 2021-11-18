@@ -1,13 +1,13 @@
-========
-Download
-========
 
-Latest release - 0.3
---------------------
+## Download
+
+
+### Latest release - 0.3
+
 
 The latest .tar.gz file for Linux - [[https://pypi.python.org/packages/source/B/BinPy/BinPy-0.3.tar.gz]]
 
-The latest .exe file for Windows  - [[https://pypi.python.org/packages/any/B/BinPy/BinPy-0.3.win-amd64.exe]]
+The latest .exe file for Windows  - [https://pypi.python.org/packages/any/B/BinPy/BinPy-0.3.win-amd64.exe](https://linkify.me/iZTfpev)
 
 
 All Downloads
@@ -39,9 +39,9 @@ Downloading the source Via PyPi
 
 You can also download it from the Python Package Index([[http://pypi.python.org/pypi/sympy]]).
 
-=============
-Installation:
-=============
+
+## Installation:
+
 
 Through the tarball
 -------------------
